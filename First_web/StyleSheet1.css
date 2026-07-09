@@ -1,0 +1,33 @@
+﻿html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.form-container {
+    text-align: center;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.form-container input[type="text"],
+.form-container textarea {
+    margin: 5px auto;
+    display: block;
+    width: 250px;
+}
+
+.form-container textarea {
+    height: 80px;
+    resize: vertical;
+}
